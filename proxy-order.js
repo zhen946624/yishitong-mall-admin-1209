@@ -6,11 +6,11 @@ const courses = [
   { id: "6", name: "元气针灸《针道无极》" },
 ];
 const pickProductName = "【车前草】1kg/袋5-10mm段2号筛（选）";
-const pickProductThumb = "/assets/pick-cheqiancao.jpg";
+const pickProductThumb = "assets/pick-cheqiancao.jpg";
 const pickCourses = [
   { id: "pick-1", name: pickProductName, thumb: pickProductThumb, spec: "切制", place: "安徽孚明", teacher: "涂华新先生", origin: 230, price: 4800 },
-  { id: "pick-2", name: "限时秒杀！ 【龙骨】", thumb: "/assets/catalog-longgu-BpvSyd4I.png", spec: "选", place: "宁夏吴忠", teacher: "刘长青先生", origin: 100, price: 9890 },
-  { id: "pick-3", name: "热门团购！ 【大黄】", thumb: "/assets/catalog-dahuang-CRqvFs7z.png", spec: "选", place: "", teacher: "涂华新", origin: 500, price: 9981 },
+  { id: "pick-2", name: "限时秒杀！ 【龙骨】", thumb: "assets/catalog-longgu-BpvSyd4I.png", spec: "选", place: "宁夏吴忠", teacher: "刘长青先生", origin: 100, price: 9890 },
+  { id: "pick-3", name: "热门团购！ 【大黄】", thumb: "assets/catalog-dahuang-CRqvFs7z.png", spec: "选", place: "", teacher: "涂华新", origin: 500, price: 9981 },
   { id: "pick-4", name: pickProductName, thumb: pickProductThumb, teacher: "刘长青", origin: 16000, price: 16000 },
   { id: "pick-5", name: pickProductName, thumb: pickProductThumb, teacher: "涂华新", origin: 6800, price: 1980 },
   { id: "pick-6", name: pickProductName, thumb: pickProductThumb, teacher: "刘长青", origin: 2980, price: 2980 },
@@ -32,10 +32,10 @@ const pickCourses = [
 const wenchuangProducts = [
   { id: "wc-1", goodsId: "106", name: "仲圣专属定制 仲圣健康门贴 + 仲圣安康入户地垫（预售）", thumb: "", spec: "", place: "", origin: 59 },
   { id: "wc-2", goodsId: "68", name: "玉灵机 经络按摩梳 立体浮雕中式国风伴手礼 送知己送长辈", thumb: "", spec: "", place: "", origin: 399 },
-  { id: "wc-3", goodsId: "95", name: "仲圣经方处方笺", thumb: "/assets/wenchuang-chufang.png", spec: "", place: "", origin: 39 },
-  { id: "wc-4", goodsId: "98", name: "元气针灸设计包包单肩百搭典雅潮流两种风格", thumb: "/assets/wenchuang-bag.png", spec: "", place: "", origin: 59 },
+  { id: "wc-3", goodsId: "95", name: "仲圣经方处方笺", thumb: "assets/wenchuang-chufang.png", spec: "", place: "", origin: 39 },
+  { id: "wc-4", goodsId: "98", name: "元气针灸设计包包单肩百搭典雅潮流两种风格", thumb: "assets/wenchuang-bag.png", spec: "", place: "", origin: 59 },
   { id: "wc-5", goodsId: "105", name: "一抹唇纹淡 草本特护润唇膏 保湿滋润补水 修护干裂破皮 呵", thumb: "", spec: "", place: "", origin: 69 },
-  { id: "wc-6", goodsId: "74", name: "何首乌草本手工洗发皂滋润护发 生发 防断发", thumb: "/assets/wenchuang-soap.png", spec: "", place: "", origin: 39 },
+  { id: "wc-6", goodsId: "74", name: "何首乌草本手工洗发皂滋润护发 生发 防断发", thumb: "assets/wenchuang-soap.png", spec: "", place: "", origin: 39 },
   { id: "wc-7", name: "元气针灸特制：针道八戒金卡饰品手机贴999足金 百福纳吉", thumb: "", spec: "", place: "" },
 ];
 let pickPage = 1;
@@ -177,9 +177,9 @@ function buildRows() {
     });
   }
   rows.push(
-    { id: "14283", userId: "604", userName: "张三", phone: "18224525084", unitId: "394", unitName: "白尔雅口腔门诊部", amount: 900, discount: 100, expect: 927, payMethod: "对公转账", tradeNo: "2133128708868542464", advisorId: "309 : 韩颢庭", orderStatus: "待审核", afterSale: "未退款", refund: 0, source: "小程序", note: "", created: "2026-12-16 17:14:50", finished: "", status: "pending", kind: "product", viewPhone: "18639021291", viewUserName: "太阳", receiver: "张三", receiverPhone: "18224525084", address: "河南省郑州市中原区高新区玉兰雅庭1幢1层白尔雅口腔门诊部", purchaser: "", merchant: "安徽孚明中药饮片有限公司", merchantLogo: "/assets/account.png", kinds: 10, countdown: "00:00:00", userMessage: "", products: [{ image: "", type: "中药饮片", id: "1293", genericName: "桂枝", name: "热门团购！【桂枝】", spec: "选", quantity: "10袋", unitPrice: "90", amount: "900", batch: "230605", soldAt: "-", cert: "-", form: "-", holder: "-" }] },
+    { id: "14283", userId: "604", userName: "张三", phone: "18224525084", unitId: "394", unitName: "白尔雅口腔门诊部", amount: 900, discount: 100, expect: 927, payMethod: "对公转账", tradeNo: "2133128708868542464", advisorId: "309 : 韩颢庭", orderStatus: "待审核", afterSale: "未退款", refund: 0, source: "小程序", note: "", created: "2026-12-16 17:14:50", finished: "", status: "pending", kind: "product", viewPhone: "18639021291", viewUserName: "太阳", receiver: "张三", receiverPhone: "18224525084", address: "河南省郑州市中原区高新区玉兰雅庭1幢1层白尔雅口腔门诊部", purchaser: "", merchant: "安徽孚明中药饮片有限公司", merchantLogo: "assets/account.png", kinds: 10, countdown: "00:00:00", userMessage: "", products: [{ image: "", type: "中药饮片", id: "1293", genericName: "桂枝", name: "热门团购！【桂枝】", spec: "选", quantity: "10袋", unitPrice: "90", amount: "900", batch: "230605", soldAt: "-", cert: "-", form: "-", holder: "-" }] },
     { id: "14280", userId: "951", userName: "卿卿", phone: "16464646466", unitId: "", unitName: "", amount: 3782, discount: 0, expect: 3893, payMethod: "微信支付", tradeNo: "2133124543689850880", advisorId: "", orderStatus: "待支付", afterSale: "未退款", refund: 0, source: "小程序", note: "", created: "2026-12-16 16:58:17", finished: "", status: "pending", kind: "product", viewPhone: "16464646466", viewUserName: "卿卿", receiver: "", receiverPhone: "", address: "", purchaser: "", merchant: "", merchantLogo: "", kinds: "", countdown: "", userMessage: "", products: [] },
-    { id: "14277", userId: "94915", userName: "郭笑语", phone: "15003830209", unitId: "1193", unitName: "动感超人诊所", amount: 129, discount: 0, expect: 172, payMethod: "对公转账", tradeNo: "2133119375904669696", advisorId: "", orderStatus: "已完成", afterSale: "未退款", refund: 0, source: "小程序", note: "", created: "2026-12-16 16:37:45", finished: "2026-12-16 16:55:15", status: "done", kind: "product", viewPhone: "15003830209", viewUserName: "新用户0209", receiver: "郭笑语", receiverPhone: "15003830209", address: "北京市市辖区东城区动感街道888", purchaser: "", merchant: "安徽孚明中药饮片有限公司", merchantLogo: "/assets/account.png", kinds: 3, countdown: "", invoiceChecked: true, userMessage: "", voucherSerial: "-", voucherImage: "/assets/voucher-receipt.png", voucherMessage: "-", products: [{ image: "", type: "中药饮片", id: "1292", genericName: "干姜", name: "【干姜】", spec: "选", quantity: "2袋", unitPrice: "55", amount: "110", batch: "260265", soldAt: "2026-12-16", cert: "-", form: "-", holder: "-" }, { image: "", type: "中药饮片", id: "1301", genericName: "合欢皮", name: "【合欢皮】1kg/袋 5-10宽丝3号筛（精选）", spec: "切制", quantity: "1袋", unitPrice: "19", amount: "19", batch: "250601", soldAt: "2026-12-16", cert: "-", form: "-", holder: "-" }] },
+    { id: "14277", userId: "94915", userName: "郭笑语", phone: "15003830209", unitId: "1193", unitName: "动感超人诊所", amount: 129, discount: 0, expect: 172, payMethod: "对公转账", tradeNo: "2133119375904669696", advisorId: "", orderStatus: "已完成", afterSale: "未退款", refund: 0, source: "小程序", note: "", created: "2026-12-16 16:37:45", finished: "2026-12-16 16:55:15", status: "done", kind: "product", viewPhone: "15003830209", viewUserName: "新用户0209", receiver: "郭笑语", receiverPhone: "15003830209", address: "北京市市辖区东城区动感街道888", purchaser: "", merchant: "安徽孚明中药饮片有限公司", merchantLogo: "assets/account.png", kinds: 3, countdown: "", invoiceChecked: true, userMessage: "", voucherSerial: "-", voucherImage: "assets/voucher-receipt.png", voucherMessage: "-", products: [{ image: "", type: "中药饮片", id: "1292", genericName: "干姜", name: "【干姜】", spec: "选", quantity: "2袋", unitPrice: "55", amount: "110", batch: "260265", soldAt: "2026-12-16", cert: "-", form: "-", holder: "-" }, { image: "", type: "中药饮片", id: "1301", genericName: "合欢皮", name: "【合欢皮】1kg/袋 5-10宽丝3号筛（精选）", spec: "切制", quantity: "1袋", unitPrice: "19", amount: "19", batch: "250601", soldAt: "2026-12-16", cert: "-", form: "-", holder: "-" }] },
     { id: "14237", userId: "604", userName: "张三", phone: "18224525084", unitId: "394", unitName: "白尔雅口腔门诊部", amount: 7930, discount: 30, expect: 0, payMethod: "微信支付", tradeNo: "2132384211477991424", advisorId: "309 : 韩颢庭", orderStatus: "已完成", afterSale: "未退款", refund: 0, source: "App", note: "", created: "2026-12-14 15:56:28", finished: "2026-12-14 15:57:11", status: "done", kind: "product", viewPhone: "18224525084", viewUserName: "张三", receiver: "", receiverPhone: "", address: "", purchaser: "", merchant: "", merchantLogo: "", kinds: "", countdown: "", invoiceChecked: false, userMessage: "", products: [] },
     { id: "14236", userId: "604", userName: "张三", phone: "18224525084", unitId: "394", unitName: "白尔雅口腔门诊部", amount: 7480, discount: 30, expect: 0, payMethod: "微信支付", tradeNo: "2132383350387380224", advisorId: "309 : 韩颢庭", orderStatus: "已完成", afterSale: "未退款", refund: 0, source: "App", note: "", created: "2026-12-14 15:53:03", finished: "2026-12-14 15:54:38", status: "done", kind: "product", viewPhone: "18224525084", viewUserName: "张三", receiver: "", receiverPhone: "", address: "", purchaser: "", merchant: "", merchantLogo: "", kinds: "", countdown: "", invoiceChecked: false, userMessage: "", products: [] },
   );
@@ -845,7 +845,7 @@ function openPayDialog(row) {
       <a id="pay-link" class="pay-url" href="${row.kind === "product" ? payPageOf(row) : payLinkOf(row)}" data-url="${payLinkOf(row)}">${payLinkOf(row)}</a>
       <button type="button" class="pay-copy" data-copy-pay>复制</button>
     </div>
-    <img class="pay-qr" src="/assets/pay-qr.png" alt="支付二维码"${row.kind === "product" ? ` data-open-pay="${payPageOf(row)}"` : ""} />
+    <img class="pay-qr" src="assets/pay-qr.png" alt="支付二维码"${row.kind === "product" ? ` data-open-pay="${payPageOf(row)}"` : ""} />
     <p class="pay-caption">${row.kind === "product" ? "仲圣平台商品专用" : "仲圣平台课程专用"}</p>
     <button type="button" class="pay-confirm" data-close>确认</button>
   </div>`;
@@ -1167,7 +1167,7 @@ function buildCreatedProductOrder(group, form) {
     address: "",
     purchaser: "",
     merchant: group.merchant,
-    merchantLogo: "/assets/account.png",
+    merchantLogo: "assets/account.png",
     kinds: group.products.length,
     countdown: `${pad(form.hours)}:00:00`,
     userMessage: "",
